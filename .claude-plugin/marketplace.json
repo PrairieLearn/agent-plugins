@@ -1,7 +1,7 @@
 {
   "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "prairielearn",
-  "description": "Official PrairieLearn plugin and skills for AI agents.",
+  "description": "Official PrairieLearn plugin for AI coding agents and assistants.",
   "owner": {
     "name": "PrairieLearn",
     "email": "support@prairielearn.com",
@@ -11,7 +11,7 @@
     {
       "name": "prairielearn",
       "source": "./",
-      "description": "Manage PrairieLearn courses, analyze student performance, author questions, and sync course repositories.",
+      "description": "Work with your PrairieLearn courses—such as analyzing student results, drafting and editing questions, handling course operations, and more.",
       "author": {
         "name": "PrairieLearn",
         "email": "support@prairielearn.com",
@@ -21,7 +21,17 @@
       "repository": "https://github.com/PrairieLearn/agent-plugins",
       "license": "MIT",
       "category": "education",
-      "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"]
+      "keywords": [
+        "prairielearn",
+        "education",
+        "teaching",
+        "assessments",
+        "homework",
+        "exams",
+        "course-management",
+        "questions",
+        "edtech"
+      ]
     }
   ]
 }
