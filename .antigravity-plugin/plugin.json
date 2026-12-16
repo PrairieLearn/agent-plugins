@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "prairielearn",
+  "displayName": "PrairieLearn",
+  "version": "0.1.0",
+  "description": "Manage PrairieLearn courses, analyze student performance, author questions, and sync course repositories.",
+  "logo": "icon.png",
+  "suggestedPrompts": [
+    "List my PrairieLearn courses and check for open student issues",
+    "Diagnose issues on an assessment from recent student results",
+    "Help me write a new PrairieLearn question"
+  ],
+  "author": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com",
+    "url": "https://www.prairielearn.com"
+  },
+  "homepage": "https://www.prairielearn.com",
+  "repository": "https://github.com/PrairieLearn/agent-plugins",
+  "license": "MIT",
+  "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"]
+}

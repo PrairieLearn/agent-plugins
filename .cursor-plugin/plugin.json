@@ -7,10 +7,6 @@
     "email": "support@prairielearn.com",
     "url": "https://www.prairielearn.com"
   },
-  "homepage": "https://www.prairielearn.com",
-  "repository": "https://github.com/PrairieLearn/agent-plugins",
-  "license": "AGPL-3.0-only",
   "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"],
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.prairielearn.com/legal/privacy"
+  "logo": "icon.png"
 }

@@ -10,7 +10,7 @@
       "category": "Education",
       "source": {
         "source": "local",
-        "path": "./plugins/openai"
+        "path": "./"
       },
       "policy": {
         "installation": "AVAILABLE",

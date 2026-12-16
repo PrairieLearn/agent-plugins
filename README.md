@@ -1,13 +1,8 @@
 # PrairieLearn Agent Plugins
 
-Official plugins connecting AI coding agents and assistants to [PrairieLearn](https://www.prairielearn.com) over MCP (`https://us.prairielearn.com/pl/mcp`) with bundled course-authoring and analysis skills.
+Official PrairieLearn plugin for AI coding agents and assistants. Connects to [PrairieLearn](https://www.prairielearn.com) over MCP (`https://us.prairielearn.com/pl/mcp`) with OAuth sign-in and bundles PrairieLearn's course-authoring and analysis skills.
 
-## Structure
-
-- `plugins/claude/` — Claude Code plugin (`.claude-plugin/plugin.json`, `.mcp.json`, `skills/`), indexed by `.claude-plugin/marketplace.json`.
-- `plugins/openai/` — OpenAI Agent Plugins package (`plugin.json`, `mcp.json`, `assets/icon.png`, `skills/`) for ChatGPT and Codex (also compatible with Agent Plugins 1.0 clients such as GitHub Copilot), indexed by `.agents/plugins/marketplace.json`.
-
-## Installing
+## Installation
 
 ### Claude Code
 
@@ -22,13 +17,37 @@ codex plugin marketplace add PrairieLearn/agent-plugins
 codex plugin add prairielearn@prairielearn
 ```
 
+## What's included
+
+- **MCP server (`prairielearn`):** Connects to `https://us.prairielearn.com/pl/mcp` using OAuth 2.1 (PKCE + Client ID Metadata Documents). Exposes tools to list courses, read course datasets, diagnose assessment issues, migrate legacy `allowAccess` rules, sync course repositories, and perform role-authorized course actions (issues, student labels, publishing extensions, and assessment time limits).
+- **Skills (`skills/`):**
+  - `prairielearn-questions` — Write, edit, review, and debug PrairieLearn questions.
+  - `prairielearn-course-data` — Analyze student results, submissions, enrollments, extensions, and reported issues.
+  - `diagnose-assessment-issues` — Diagnose problems in an assessment from past student results and question source.
+  - `copy-course-instance-to-new-term` — Copy a course instance to a new term and map dates to the new academic calendar.
+  - `share-course-content` — Configure question, assessment, and course instance sharing.
+
+## Authentication
+
+When you first invoke a PrairieLearn tool, your client opens your browser to approve the connection in PrairieLearn. Access is scoped to the permissions you approve and restricted to your existing course roles. Connections can be revoked at any time from your PrairieLearn User Settings page.
+
+## Repository layout
+
+Skills live once in `skills/` and are shared across all supported agent manifests at the repository root:
+
+- **Agent Plugins 1.0 (OpenAI / GitHub Copilot):** `plugin.json`, `mcp.json`
+- **Codex:** `.agents/plugins/marketplace.json`, `.codex-plugin/plugin.json`, `.mcp.json`
+- **Claude Code:** `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `.mcp.json`
+- **Cursor:** `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json`, `.mcp.json`
+- **Antigravity:** `.antigravity-plugin/plugin.json`, `mcp_config.json`
+
 ## Maintainer commands
 
-### Validate the Claude marketplace and plugin
+### Validate Claude marketplace and plugin
 
 ```sh
 claude plugin validate --strict .
-claude plugin validate --profile directory --strict plugins/claude
+claude plugin validate --profile directory --strict .claude-plugin/plugin.json
 ```
 
 ### Build the OpenAI directory upload ZIP
@@ -37,8 +56,15 @@ claude plugin validate --profile directory --strict plugins/claude
 ./scripts/build-openai-zip.sh
 ```
 
-This writes `dist/prairielearn-openai-plugin.zip` for upload in the OpenAI Platform Plugins portal.
+Packages only the clean Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip` for upload in the OpenAI Platform Plugins portal.
 
 ### Updating skills from `PrairieLearn/PrairieLearn`
 
-The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. When skills change there, copy them into both `plugins/claude/skills/` and `plugins/openai/skills/`.
+The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. When skills change there, copy them into `skills/` here.
+
+## Documentation and support
+
+- Documentation: <https://docs.prairielearn.com>
+- Privacy Policy: <https://www.prairielearn.com/legal/privacy>
+- Terms of Service: <https://www.prairielearn.com/legal/terms>
+- Support: <support@prairielearn.com>

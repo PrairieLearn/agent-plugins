@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "prairielearn": {
+      "serverUrl": "https://us.prairielearn.com/pl/mcp"
+    }
+  }
+}

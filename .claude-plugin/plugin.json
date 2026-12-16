@@ -1,0 +1,17 @@
+{
+  "name": "prairielearn",
+  "version": "0.1.0",
+  "description": "Manage PrairieLearn courses, analyze student performance, author questions, and sync course repositories.",
+  "mcpServers": "./.mcp.json",
+  "author": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com",
+    "url": "https://www.prairielearn.com"
+  },
+  "homepage": "https://www.prairielearn.com",
+  "privacyPolicyUrl": "https://www.prairielearn.com/legal/privacy",
+  "repository": "https://github.com/PrairieLearn/agent-plugins",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"]
+}

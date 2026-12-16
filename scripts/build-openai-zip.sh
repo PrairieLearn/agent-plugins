@@ -9,8 +9,8 @@ mkdir -p "${out_dir}"
 rm -f "${zip_path}"
 
 (
-  cd "${repo_root}/plugins/openai"
-  COPYFILE_DISABLE=1 zip -q -r -X "${zip_path}" . -x '*.DS_Store'
+  cd "${repo_root}"
+  COPYFILE_DISABLE=1 zip -q -r -X "${zip_path}" plugin.json mcp.json icon.png skills -x '*.DS_Store'
 )
 
 echo "Built ${zip_path}"

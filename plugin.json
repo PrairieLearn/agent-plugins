@@ -10,7 +10,7 @@
   },
   "homepage": "https://www.prairielearn.com",
   "repository": "https://github.com/PrairieLearn/agent-plugins",
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"],
   "extensions": {
     "com.openai": {
@@ -29,8 +29,8 @@
         "websiteURL": "https://www.prairielearn.com",
         "privacyPolicyURL": "https://www.prairielearn.com/legal/privacy",
         "termsOfServiceURL": "https://www.prairielearn.com/legal/terms",
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png"
+        "logo": "./icon.png",
+        "composerIcon": "./icon.png"
       }
     }
   }
