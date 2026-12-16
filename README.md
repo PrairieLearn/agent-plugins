@@ -38,7 +38,6 @@ Skills live once in `skills/` and are shared across all supported agent manifest
 - **Agent Plugins 1.0 (OpenAI / GitHub Copilot):** `plugin.json`, `mcp.json`
 - **Codex:** `.agents/plugins/marketplace.json`, `.codex-plugin/plugin.json`, `.mcp.json`
 - **Claude Code:** `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `.mcp.json`
-- **Cursor:** `.cursor-plugin/marketplace.json`, `.cursor-plugin/plugin.json`, `.mcp.json`
 - **Antigravity:** `.antigravity-plugin/plugin.json`, `mcp_config.json`
 
 ## Maintainer commands
