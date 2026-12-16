@@ -43,24 +43,16 @@ Skills live once in `skills/` and are shared across all supported agent manifest
 
 ## Maintainer commands
 
-### Validate Claude marketplace and plugin
-
 ```sh
-claude plugin validate --strict .
-claude plugin validate --profile directory --strict .claude-plugin/plugin.json
+make validate                                        # Validate all JSON manifests + Claude marketplace & directory checks
+make build-openai-zip                                # Build dist/prairielearn-openai-plugin.zip for OpenAI Platform upload
+make sync-skills PRAIRIELEARN_DIR=../PrairieLearn    # Copy skills from an adjacent PrairieLearn checkout into skills/
+make clean                                           # Remove dist/
 ```
 
-### Build the OpenAI directory upload ZIP
+`make build-openai-zip` packages only the clean Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip`.
 
-```sh
-./scripts/build-openai-zip.sh
-```
-
-Packages only the clean Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip` for upload in the OpenAI Platform Plugins portal.
-
-### Updating skills from `PrairieLearn/PrairieLearn`
-
-The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. When skills change there, copy them into `skills/` here.
+The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. Run `make sync-skills` (setting `PRAIRIELEARN_DIR` if your checkout isn't at `../PrairieLearn`) whenever skills change there.
 
 ## Documentation and support
 
