@@ -1,0 +1,21 @@
+{
+  "name": "prairielearn",
+  "interface": {
+    "displayName": "PrairieLearn"
+  },
+  "plugins": [
+    {
+      "name": "prairielearn",
+      "description": "Manage PrairieLearn courses, analyze student performance, author questions, and sync course repositories.",
+      "category": "Education",
+      "source": {
+        "source": "local",
+        "path": "./plugins/openai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

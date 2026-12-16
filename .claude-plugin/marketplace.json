@@ -1,0 +1,16 @@
+{
+  "name": "prairielearn",
+  "owner": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com"
+  },
+  "description": "Official PrairieLearn plugins for AI agents.",
+  "plugins": [
+    {
+      "name": "prairielearn",
+      "source": "./plugins/claude",
+      "description": "Manage PrairieLearn courses, analyze student performance, author questions, and sync course repositories.",
+      "category": "education"
+    }
+  ]
+}
