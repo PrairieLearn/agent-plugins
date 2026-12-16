@@ -12,6 +12,5 @@
   "privacyPolicyUrl": "https://www.prairielearn.com/legal/privacy",
   "repository": "https://github.com/PrairieLearn/agent-plugins",
   "license": "MIT",
-  "icon": "./icon.png",
   "keywords": ["prairielearn", "education", "assessments", "course-management", "questions"]
 }
