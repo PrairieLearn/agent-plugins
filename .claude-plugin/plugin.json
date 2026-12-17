@@ -1,0 +1,27 @@
+{
+  "name": "prairielearn",
+  "displayName": "PrairieLearn",
+  "version": "0.1.0",
+  "description": "Work with your PrairieLearn courses—such as analyzing student results, drafting and editing questions, handling course operations, and more.",
+  "mcpServers": "./.mcp.json",
+  "author": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com",
+    "url": "https://www.prairielearn.com"
+  },
+  "homepage": "https://www.prairielearn.com",
+  "privacyPolicyUrl": "https://www.prairielearn.com/legal/privacy",
+  "repository": "https://github.com/PrairieLearn/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "prairielearn",
+    "education",
+    "teaching",
+    "assessments",
+    "homework",
+    "exams",
+    "course-management",
+    "questions",
+    "edtech"
+  ]
+}

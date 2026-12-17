@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "prairielearn",
+  "displayName": "PrairieLearn",
+  "version": "0.1.0",
+  "description": "Work with your PrairieLearn courses—such as analyzing student results, drafting and editing questions, handling course operations, and more.",
+  "logo": "icon.png",
+  "suggestedPrompts": [
+    "Check my PrairieLearn courses for open student-reported issues",
+    "Analyze recent student results on an assessment and flag problematic questions",
+    "Help me draft a new randomized, auto-graded PrairieLearn question"
+  ],
+  "author": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com",
+    "url": "https://www.prairielearn.com"
+  },
+  "homepage": "https://www.prairielearn.com",
+  "repository": "https://github.com/PrairieLearn/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "prairielearn",
+    "education",
+    "teaching",
+    "assessments",
+    "homework",
+    "exams",
+    "course-management",
+    "questions",
+    "edtech"
+  ]
+}

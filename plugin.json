@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prairielearn",
+  "version": "0.1.0",
+  "description": "Work with your PrairieLearn courses—such as analyzing student results, drafting and editing questions, handling course operations, and more.",
+  "author": {
+    "name": "PrairieLearn",
+    "email": "support@prairielearn.com",
+    "url": "https://www.prairielearn.com"
+  },
+  "homepage": "https://www.prairielearn.com",
+  "repository": "https://github.com/PrairieLearn/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "prairielearn",
+    "education",
+    "teaching",
+    "assessments",
+    "homework",
+    "exams",
+    "course-management",
+    "questions",
+    "edtech"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PrairieLearn",
+        "shortDescription": "Build & run your courses",
+        "longDescription": "Connect to your PrairieLearn courses for course-staff workflows—such as analyzing student and assessment performance, triaging student-reported issues, managing extensions and time limits, drafting questions, and syncing course updates. In coding agents with a local course repository, bundled PrairieLearn skills also help with course-file work such as editing questions, diagnosing assessment problems, and setting up new terms. Access is limited to your existing PrairieLearn course roles and the permissions you approve on sign-in, and can be disconnected anytime from Settings in PrairieLearn.",
+        "developerName": "PrairieLearn",
+        "category": "Education",
+        "capabilities": ["Interactive", "Read", "Write"],
+        "defaultPrompt": [
+          "Check my PrairieLearn courses for open student-reported issues",
+          "Analyze recent student results on an assessment and flag problematic questions",
+          "Help me draft a new randomized, auto-graded PrairieLearn question"
+        ],
+        "websiteURL": "https://www.prairielearn.com",
+        "privacyPolicyURL": "https://www.prairielearn.com/legal/privacy",
+        "termsOfServiceURL": "https://www.prairielearn.com/legal/terms",
+        "logo": "./icon.png",
+        "composerIcon": "./icon.png"
+      }
+    }
+  }
+}
