@@ -48,6 +48,10 @@ This repository also includes manifests for Agent Plugins 1.0 clients (such as C
 
 ## For maintainers
 
+### Testing and submission
+
+Share the [reviewer walkthrough](demo/README.md) with OpenAI and Anthropic. The [maintainer guide](demo/MAINTAINERS.md) covers testing, submission, and setting up the [STAT 101 example course](demo/course/).
+
 ### Repository layout
 
 Skills live once in `skills/` and are shared across all supported agent manifests at the repository root:
@@ -66,6 +70,6 @@ make sync-skills PRAIRIELEARN_DIR=../PrairieLearn    # Copy skills from an adjac
 make clean                                           # Remove dist/
 ```
 
-`make build-openai-zip` packages only the Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip`.
+`make build-openai-zip` packages only the Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip`. The build adds [OpenAI’s required OAuth settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission) to the packaged `mcp.json`. The portable manifest stays compatible with the Agent Plugins 1.0 schema. Use the generated ZIP for upload.
 
 The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. Run `make sync-skills` (setting `PRAIRIELEARN_DIR` if your checkout isn't at `../PrairieLearn`) whenever skills change there.

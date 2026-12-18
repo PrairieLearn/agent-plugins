@@ -1,0 +1,19 @@
+<pl-question-panel>
+  <p>Six rides from Market Station lasted {{params.times}} minutes.</p>
+  <p>Find the median ride duration.</p>
+</pl-question-panel>
+
+<pl-number-input
+  answers-name="median"
+  label="Median"
+  suffix="minutes"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+
+<pl-answer-panel>
+  <p>
+    In increasing order, the durations are {{params.ordered}} minutes. The middle pair gives
+    $({{params.lower}} + {{params.upper}}) / 2 = {{correct_answers.median}}$ minutes.
+  </p>
+</pl-answer-panel>

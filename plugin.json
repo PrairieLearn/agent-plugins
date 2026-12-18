@@ -37,6 +37,7 @@
           "Help me draft a new randomized, auto-graded PrairieLearn question"
         ],
         "websiteURL": "https://www.prairielearn.com",
+        "supportURL": "https://www.prairielearn.com/support",
         "privacyPolicyURL": "https://www.prairielearn.com/legal/privacy",
         "termsOfServiceURL": "https://www.prairielearn.com/legal/terms",
         "logo": "./icon.png",

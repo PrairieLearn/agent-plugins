@@ -1,0 +1,38 @@
+{
+  "uuid": "adf8adfb-351c-4983-9a81-ea5d426c20d9",
+  "type": "Homework",
+  "title": "Conditional probability and independence",
+  "set": "Homework",
+  "number": "2",
+  "accessControl": [
+    {
+      "dateControl": {
+        "release": {
+          "date": "2027-02-01T08:00:00"
+        },
+        "due": {
+          "date": "2027-02-07T23:59:00"
+        }
+      }
+    }
+  ],
+  "text": "Use the bike-share logs to estimate the chance of finding a bike, compare trip types, and check whether rain and empty stations are independent. Report probabilities as percentages where requested.",
+  "zones": [
+    {
+      "questions": [
+        {
+          "id": "available-bike",
+          "autoPoints": 3
+        },
+        {
+          "id": "member-trips",
+          "autoPoints": 4
+        },
+        {
+          "id": "independent-events",
+          "autoPoints": 3
+        }
+      ]
+    }
+  ]
+}

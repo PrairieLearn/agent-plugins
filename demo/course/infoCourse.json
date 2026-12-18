@@ -1,0 +1,36 @@
+{
+  "name": "STAT 101",
+  "title": "Introduction to Statistics",
+  "assessmentSets": [
+    {
+      "abbreviation": "HW",
+      "name": "Homework",
+      "heading": "Homework",
+      "color": "green1"
+    },
+    {
+      "abbreviation": "PQ",
+      "name": "Practice Quiz",
+      "heading": "Practice Quizzes",
+      "color": "yellow1"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Descriptive statistics",
+      "color": "blue1",
+      "description": "Use measures of center to describe a distribution and assess the effect of an outlier."
+    },
+    {
+      "name": "Probability",
+      "color": "green1",
+      "description": "Use complements, conditional probability, and independence to reason about events."
+    },
+    {
+      "name": "Sampling",
+      "color": "purple1",
+      "description": "Identify who a sampling method is likely to miss."
+    }
+  ],
+  "timezone": "America/Chicago"
+}

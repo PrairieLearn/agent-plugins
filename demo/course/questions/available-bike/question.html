@@ -1,0 +1,25 @@
+<pl-question-panel>
+  <p>
+    At 8 a.m. on {{params.empty}} of the last {{params.days}} weekdays, Library Station had no bikes
+    available.
+  </p>
+  <p>
+    If you select one of those weekdays uniformly at random, what is the probability that at least
+    one bike was available at 8 a.m.? Give your answer as a percentage.
+  </p>
+</pl-question-panel>
+
+<pl-number-input
+  answers-name="percent"
+  label="Probability"
+  suffix="%"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+
+<pl-answer-panel>
+  <p>
+    The station had bikes on {{params.available}} of {{params.days}} weekdays. The percentage is
+    $100 \times {{params.available}} / {{params.days}} = {{correct_answers.percent}}$.
+  </p>
+</pl-answer-panel>

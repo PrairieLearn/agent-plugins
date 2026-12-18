@@ -1,0 +1,47 @@
+<pl-question-panel>
+  <p>Central Station recorded the following trips yesterday.</p>
+  <table class="table table-sm text-center">
+    <caption>
+      Trips by pass type and bike type
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col">Pass type</th>
+        <th scope="col">E-bike</th>
+        <th scope="col">Standard bike</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Member</th>
+        <td>{{params.electric}}</td>
+        <td>{{params.standard}}</td>
+      </tr>
+      <tr>
+        <th scope="row">Day pass</th>
+        <td>{{params.day_electric}}</td>
+        <td>{{params.day_standard}}</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    A trip is selected uniformly at random from the trips made by members. What is the probability
+    that the trip used an e-bike? Give your answer as a percentage.
+  </p>
+</pl-question-panel>
+
+<pl-number-input
+  answers-name="percent"
+  label="Probability"
+  suffix="%"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+
+<pl-answer-panel>
+  <p>
+    Among the {{params.members}} member trips, {{params.electric}} used e-bikes. Only the member row
+    belongs in the denominator, so the percentage is $100 \times {{params.electric}} /
+    {{params.members}} = {{correct_answers.percent}}$.
+  </p>
+</pl-answer-panel>

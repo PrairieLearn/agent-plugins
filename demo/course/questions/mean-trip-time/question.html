@@ -1,0 +1,19 @@
+<pl-question-panel>
+  <p>Five bikes returned to River Station after rides lasting {{params.times}} minutes.</p>
+  <p>What was the mean duration of these five rides?</p>
+</pl-question-panel>
+
+<pl-number-input
+  answers-name="mean"
+  label="Average"
+  suffix="minutes"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+
+<pl-answer-panel>
+  <p>
+    The rides lasted {{params.total}} minutes in total. Dividing by five gives \({{params.total}} /
+    5 = {{correct_answers.mean}}\) minutes per ride.
+  </p>
+</pl-answer-panel>

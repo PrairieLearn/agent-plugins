@@ -1,0 +1,20 @@
+{
+  "uuid": "9c23979f-2dea-4314-8f3e-8ece09c53641",
+  "longName": "Spring 2027",
+  "publishing": {},
+  "selfEnrollment": {
+    "enabled": false
+  },
+  "studentLabels": [
+    {
+      "uuid": "5ee44b65-117e-4814-ac7a-0e7b23992e4a",
+      "name": "Tuesday discussion",
+      "color": "blue1"
+    },
+    {
+      "uuid": "1b6eef53-bd6d-4c32-b606-392e9b44fe30",
+      "name": "Thursday discussion",
+      "color": "green1"
+    }
+  ]
+}
