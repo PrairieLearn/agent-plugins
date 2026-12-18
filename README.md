@@ -50,7 +50,7 @@ This repository also includes manifests for Agent Plugins 1.0 clients (such as C
 
 ### Testing and submission
 
-The [shared test plan](demo/README.md) walks through preparing a practice quiz, checking topic coverage, and resolving a duplicate issue. Use the [STAT 101 course](demo/course/) to try question authoring locally or recreate the Spring 2027 offering.
+Share the [reviewer walkthrough](demo/README.md) with OpenAI and Anthropic. The [maintainer guide](demo/MAINTAINERS.md) covers testing, submission, and setting up the [STAT 101 example course](demo/course/).
 
 ### Repository layout
 
