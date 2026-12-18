@@ -1,22 +1,24 @@
 <pl-question-panel>
   <p>
-    On a randomly selected morning, the probability of rain is 0.4 and the probability that South
-    Station is empty is 0.2. The probability of both events occurring is 0.08.
+    The transportation office reviewed 100 weekday mornings at South Station. It rained on 40 of
+    those mornings. The station was empty at 8 a.m. on 20 mornings, including 8 rainy mornings.
   </p>
-  <p>Which statement is correct?</p>
+  <p>
+    Choose a weekday morning uniformly at random from these records. What does knowing that it
+    rained tell you about the chance of finding the station empty?
+  </p>
 </pl-question-panel>
 
 <pl-multiple-choice answers-name="relationship" order="fixed">
-  <pl-answer correct="false">Rain and an empty station are mutually exclusive.</pl-answer>
-  <pl-answer correct="false">Rain makes an empty station more likely.</pl-answer>
-  <pl-answer correct="true">Rain and an empty station are independent.</pl-answer>
-  <pl-answer correct="false">Rain makes an empty station less likely.</pl-answer>
+  <pl-answer correct="false">The chance drops to 8%.</pl-answer>
+  <pl-answer correct="false">The chance drops to 12%.</pl-answer>
+  <pl-answer correct="true">The chance stays at 20%.</pl-answer>
+  <pl-answer correct="false">The chance rises to 40%.</pl-answer>
 </pl-multiple-choice>
 
 <pl-answer-panel>
   <p>
-    The product $0.4 \times 0.2 = 0.08$ equals the probability of both events occurring. That
-    establishes independence. Since the joint probability is positive, the events can occur
-    together.
+    The station was empty on 8 of the 40 rainy mornings. That gives $8/40 = 20\%$, the same as
+    $20/100$ for all mornings. Rain and an empty station are independent in these records.
   </p>
 </pl-answer-panel>

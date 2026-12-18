@@ -1,0 +1,38 @@
+{
+  "uuid": "153222f6-a17b-4c49-a5c3-bde883e7a746",
+  "type": "Homework",
+  "title": "Measures of center and outliers",
+  "set": "Homework",
+  "number": "1",
+  "accessControl": [
+    {
+      "dateControl": {
+        "release": {
+          "date": "2027-01-25T08:00:00"
+        },
+        "due": {
+          "date": "2027-01-31T23:59:00"
+        }
+      }
+    }
+  ],
+  "text": "The campus transportation office wants to report a typical bike trip time. Calculate the mean and median, then decide how a missed return scan affects each measure.",
+  "zones": [
+    {
+      "questions": [
+        {
+          "id": "mean-trip-time",
+          "autoPoints": 4
+        },
+        {
+          "id": "median-trip-time",
+          "autoPoints": 3
+        },
+        {
+          "id": "outlier-impact",
+          "autoPoints": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,44 +1,36 @@
 {
   "name": "STAT 101",
-  "title": "Bike-share statistics",
+  "title": "Introduction to Statistics",
   "assessmentSets": [
     {
-      "abbreviation": "PLEC",
-      "name": "Prelecture",
-      "heading": "Prelectures",
-      "color": "turquoise1"
+      "abbreviation": "HW",
+      "name": "Homework",
+      "heading": "Homework",
+      "color": "green1"
     },
-    { "abbreviation": "LEC", "name": "Lecture", "heading": "Lectures", "color": "turquoise2" },
-    { "abbreviation": "LAB", "name": "Lab", "heading": "Labs", "color": "blue1" },
-    { "abbreviation": "HW", "name": "Homework", "heading": "Homeworks", "color": "green1" },
     {
       "abbreviation": "PQ",
       "name": "Practice Quiz",
       "heading": "Practice Quizzes",
       "color": "yellow1"
-    },
-    { "abbreviation": "Q", "name": "Quiz", "heading": "Quizzes", "color": "yellow2" },
-    {
-      "abbreviation": "PE",
-      "name": "Practice Exam",
-      "heading": "Practice Exams",
-      "color": "pink1"
-    },
-    { "abbreviation": "E", "name": "Exam", "heading": "Exams", "color": "pink2" },
-    { "abbreviation": "U", "name": "Unknown", "heading": "Unknown", "color": "red3" }
+    }
   ],
   "topics": [
     {
       "name": "Descriptive statistics",
       "color": "blue1",
-      "description": "Summarize ride times and compare stations."
+      "description": "Use measures of center to describe a distribution and assess the effect of an outlier."
     },
     {
       "name": "Probability",
       "color": "green1",
-      "description": "Reason about events, sampling and conditional probability."
+      "description": "Use complements, conditional probability, and independence to reason about events."
+    },
+    {
+      "name": "Sampling",
+      "color": "purple1",
+      "description": "Identify who a sampling method is likely to miss."
     }
   ],
-  "tags": [],
   "timezone": "America/Chicago"
 }

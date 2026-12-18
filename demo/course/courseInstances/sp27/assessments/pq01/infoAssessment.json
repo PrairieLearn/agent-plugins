@@ -1,0 +1,45 @@
+{
+  "uuid": "f1c667f9-69b0-4363-996e-799880b3d394",
+  "type": "Exam",
+  "title": "Sampling, data summaries, and probability",
+  "set": "Practice Quiz",
+  "number": "1",
+  "accessControl": [
+    {
+      "dateControl": {
+        "release": {
+          "date": "2027-02-08T08:00:00"
+        },
+        "due": {
+          "date": "2027-02-14T23:59:00"
+        },
+        "durationMinutes": 15
+      }
+    }
+  ],
+  "text": "Try the four questions without notes. You have 15 minutes per attempt. You can retake the quiz for practice.",
+  "zones": [
+    {
+      "questions": [
+        {
+          "id": "outlier-impact",
+          "autoPoints": [4]
+        },
+        {
+          "id": "combined-mean",
+          "autoPoints": [6]
+        },
+        {
+          "id": "member-trips",
+          "autoPoints": [6]
+        },
+        {
+          "id": "survey-bias",
+          "autoPoints": [4]
+        }
+      ]
+    }
+  ],
+  "multipleInstance": true,
+  "requireHonorCode": false
+}
