@@ -1,0 +1,38 @@
+<pl-question-panel>
+  <p>
+    In one hour, North Station recorded {{params.north}} rides averaging {{params.short}} minutes
+    each. Hill Station recorded {{params.hill}} rides averaging {{params.long}} minutes each.
+  </p>
+  <p>
+    Across both stations, how many minutes were ridden in total? What was the mean duration per
+    ride?
+  </p>
+</pl-question-panel>
+
+<pl-number-input
+  answers-name="total"
+  label="Total duration"
+  suffix="minutes"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+<pl-number-input
+  answers-name="mean"
+  label="Mean duration"
+  suffix="minutes"
+  rtol="0"
+  atol="0.0001"
+></pl-number-input>
+
+<pl-answer-panel>
+  <p>
+    The stations contributed \({{params.north}} \times {{params.short}}\) and \({{params.hill}}
+    \times {{params.long}}\) minutes. Together they account for {{correct_answers.total}} minutes
+    over {{params.rides}} rides.
+  </p>
+  <p>
+    Dividing gives \({{correct_answers.total}} / {{params.rides}} = {{correct_answers.mean}}\)
+    minutes per ride. A simple average of the two station means would give the smaller station too
+    much weight.
+  </p>
+</pl-answer-panel>

@@ -1,0 +1,27 @@
+{
+  "uuid": "adf8adfb-351c-4983-9a81-ea5d426c20d9",
+  "type": "Homework",
+  "title": "Probability at the station",
+  "set": "Homework",
+  "number": "2",
+  "accessControl": [],
+  "text": "Use bike availability and ride records to reason about complements, conditional probability and independence.",
+  "zones": [
+    {
+      "questions": [
+        {
+          "id": "available-bike",
+          "autoPoints": 3
+        },
+        {
+          "id": "member-trips",
+          "autoPoints": 4
+        },
+        {
+          "id": "independent-events",
+          "autoPoints": 3
+        }
+      ]
+    }
+  ]
+}

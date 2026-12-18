@@ -22,7 +22,7 @@ validate-claude:
 	claude plugin validate --profile directory --strict .claude-plugin/plugin.json
 
 build-openai-zip:
-	./scripts/build-openai-zip.sh
+	python3 scripts/build-openai-zip.py
 
 sync-skills:
 	./scripts/sync-skills.sh "$(PRAIRIELEARN_DIR)"
