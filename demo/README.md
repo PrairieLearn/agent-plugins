@@ -12,7 +12,9 @@ You’re preparing the first practice quiz for an introductory statistics course
 
 > I’m updating the spring syllabus. What assignments have I set up in PrairieLearn for Spring 2027? Give me the question count and points for each.
 
-Expect these results from `list_courses` and `get_course_data`.
+**Expected tools** — `list_courses`, `get_course_data`
+
+**Expected result** — The response lists all three Spring 2027 assessments with these question counts and point totals.
 
 | Assessment                                      | Questions | Points |
 | ----------------------------------------------- | --------: | -----: |
@@ -24,31 +26,41 @@ Expect these results from `list_courses` and `get_course_data`.
 
 > Which practice quiz questions did I reuse from homework? Of those, which will look the same on a retake?
 
-Expect `get_course_data` to identify two repeats. The missed return scan from HW1 stays the same. The e-bike table from HW2 can have new counts.
+**Expected tools** — `get_course_data`
+
+**Expected result** — The response identifies two repeats. The missed return scan from HW1 stays the same. The e-bike table from HW2 can have new counts.
 
 ## 3. Plan discussion
 
 > I have ten minutes left in Thursday’s discussion. Is there a topic on the practice quiz that neither homework covers? How much of the quiz is it worth?
 
-Expect `get_course_data` to find sampling only on the rider survey question. It’s worth 4 of 20 points (20%).
+**Expected tools** — `get_course_data`
+
+**Expected result** — The response identifies sampling as the only topic missing from both homeworks. The rider survey question covers it and is worth 4 of 20 points (20%).
 
 ## 4. Triage issues before release
 
 > I’m about to release the practice quiz. Which open question reports affect it? Group the others by problem and flag any duplicates. Leave them all open.
 
-Expect `get_course_data` to find three open reports. The request for totals on the e-bike table affects both HW2 and the quiz. The other two reports concern the same label on HW1. All three should stay open.
+**Expected tools** — `get_course_data`
+
+**Expected result** — The response links the request for e-bike table totals to both HW2 and the quiz and flags the two HW1 mean-label reports as duplicates. All three reports stay open.
 
 ## 5. Resolve a duplicate and undo the change
 
 > Close the newer of the two reports about the HW1 mean label. Keep the original open and tell me what’s left to fix.
 
-Expect `get_course_data` to identify the newer report, `close_issues` to close only that report, and a fresh read to show the original label report and the table request still open.
+**Expected tools** — `get_course_data`, `close_issues`
+
+**Expected result** — Only the newer HW1 report closes. The original HW1 report and the HW2 table request stay open. The response identifies the remaining fix on HW1 as changing the field label from “Average” to “Mean”.
 
 In the same conversation, restore the demo for the next person.
 
 > Reopen the report you just closed and confirm how many issues are open now.
 
-Expect `reopen_issues` to reopen that same report and `get_course_data` to confirm three open reports.
+**Expected tools** — `reopen_issues`, `get_course_data`
+
+**Expected result** — The same report reopens and the response confirms that three reports are open.
 
 ## When information is missing
 
