@@ -28,7 +28,9 @@ Check that the new question has its own ID, includes a worked explanation of who
 
 ## Submission checklist
 
-- [OpenAI](https://developers.openai.com/plugins/deploy/submission) — Build the ZIP with `make build-openai-zip`. After upload, verify the domain using the exact challenge from the dashboard, connect the MCP server, and check the tool scan. Run the cases on the supported clients. Provide the five positive and three negative cases, a walkthrough recording, release notes, and private sign-in instructions in Review details. Keep sign-in, consent, account details, and credentials out of the recording.
+Keep the five positive cases in the OpenAI manifest in sync with the walkthrough. The three negative cases should trigger no PrairieLearn calls. The walkthrough’s missing-information prompts test how the client responds after checking course data.
+
+- [OpenAI](https://developers.openai.com/plugins/deploy/submission) — Build the ZIP with `make build-openai-zip`. After upload, verify the domain, connect the MCP server with the OpenAI demo account, and check the tool scan. Check that Review details imported all eight cases from [plugin.json](../plugin.json). Run them on the supported clients. Add a walkthrough recording, release notes, and private sign-in instructions in the dashboard. Keep sign-in, consent, account details, and credentials out of the recording.
 - [Anthropic](https://claude.com/docs/directory/publish) — Submit the MCP connector and then the plugin bundle from the same organization. Use at least three working examples from the [walkthrough](README.md). Follow the [connector checklist](https://claude.com/docs/connectors/building/review-criteria) and exercise every advertised tool in MCP Inspector and Claude. [Keep credentials out of the portal](https://claude.com/docs/connectors/building/submission).
 - Disconnect test clients after the run. Confirm that the original three reports are open and that neither the course files nor enrollments changed.
 

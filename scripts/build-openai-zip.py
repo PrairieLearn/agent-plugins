@@ -17,6 +17,12 @@ server["extensions"] = {
             "authorizationUrl": "https://us.prairielearn.com/pl/oauth/authorize",
             "tokenUrl": "https://us.prairielearn.com/pl/oauth/token",
             "client": {"mode": "cimd"},
+            "defaultScopes": [
+                "skills:read",
+                "course:sync",
+                "course_data:read",
+                "course_data:write",
+            ],
         }
     }
 }
