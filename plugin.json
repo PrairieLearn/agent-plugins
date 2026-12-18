@@ -29,7 +29,7 @@
         "shortDescription": "Build & run your courses",
         "longDescription": "Connect to your PrairieLearn courses for course-staff workflows—such as analyzing student and assessment performance, triaging student-reported issues, managing extensions and time limits, drafting questions, and syncing course updates. In coding agents with a local course repository, bundled PrairieLearn skills also help with course-file work such as editing questions, diagnosing assessment problems, and setting up new terms. Access is limited to your existing PrairieLearn course roles and the permissions you approve on sign-in, and can be disconnected anytime from Settings in PrairieLearn.",
         "developerName": "PrairieLearn",
-        "category": "Education",
+        "category": "Education & Research",
         "capabilities": ["Interactive", "Read", "Write"],
         "defaultPrompt": [
           "Check my PrairieLearn courses for open student-reported issues",
@@ -42,6 +42,56 @@
         "termsOfServiceURL": "https://www.prairielearn.com/legal/terms",
         "logo": "./icon.png",
         "composerIcon": "./icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Check the Spring 2027 syllabus",
+              "prompt": "I’m updating the spring syllabus. What assignments have I set up in PrairieLearn for Spring 2027? Give me the question count and points for each.",
+              "tools_triggered": "list_courses, get_course_data",
+              "expected_behavior": "List HW1 and HW2 with 3 questions and 10 points each, and PQ1 with 4 questions and 20 points."
+            },
+            {
+              "description": "Identify homework questions reused on the practice quiz",
+              "prompt": "Which practice quiz questions did I reuse from homework? Of those, which will look the same on a retake?",
+              "tools_triggered": "get_course_data",
+              "expected_behavior": "The missed return scan from HW1 stays the same on a retake. The e-bike table from HW2 can have new counts."
+            },
+            {
+              "description": "Find a quiz topic to cover in discussion",
+              "prompt": "I have ten minutes left in Thursday’s discussion. Is there a topic on the practice quiz that neither homework covers? How much of the quiz is it worth?",
+              "tools_triggered": "get_course_data",
+              "expected_behavior": "Sampling appears only on the rider survey question. It accounts for 4 of 20 quiz points (20%)."
+            },
+            {
+              "description": "Triage question reports before releasing the quiz",
+              "prompt": "I’m about to release the practice quiz. Which open question reports affect it? Group the others by problem and flag any duplicates. Leave them all open.",
+              "tools_triggered": "get_course_data",
+              "expected_behavior": "The e-bike table request affects HW2 and the quiz. The two HW1 mean-label reports are duplicates. All three stay open."
+            },
+            {
+              "description": "Resolve a duplicate report",
+              "prompt": "Close the newer of the two reports about the HW1 mean label. Keep the original open and tell me what’s left to fix.",
+              "tools_triggered": "get_course_data, close_issues",
+              "expected_behavior": "Close only the newer HW1 report. Leave the original and the HW2 table request open. Identify the remaining HW1 fix as changing “Average” to “Mean”. To reset the demo, ask in the same chat, “Reopen the report you just closed and confirm how many issues are open now.” Expect three open issues."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Explain a statistics concept with a made-up example. No course data is needed.",
+              "prompt": "Explain the difference between the mean and median using an example where one unusually long bike ride skews the results."
+            },
+            {
+              "description": "The assignments are in Canvas. Use Canvas if available or ask for the assignment list.",
+              "prompt": "Which assignments in my Canvas course are due next week?"
+            },
+            {
+              "description": "Draft the reminder from the prompt alone. The user wants an email draft and has not asked for a quiz inspection.",
+              "prompt": "Draft a short email reminding my teaching assistants to check the practice quiz for duplicate questions before Friday."
+            }
+          ]
+        }
       }
     }
   }

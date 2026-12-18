@@ -28,7 +28,7 @@
     "shortDescription": "Build & run your courses",
     "longDescription": "Connect to your PrairieLearn courses for course-staff workflows—such as analyzing student and assessment performance, triaging student-reported issues, managing extensions and time limits, drafting questions, and syncing course updates. In coding agents with a local course repository, bundled PrairieLearn skills also help with course-file work such as editing questions, diagnosing assessment problems, and setting up new terms. Access is limited to your existing PrairieLearn course roles and the permissions you approve on sign-in, and can be disconnected anytime from Settings in PrairieLearn.",
     "developerName": "PrairieLearn",
-    "category": "Education",
+    "category": "Education & Research",
     "capabilities": ["Interactive", "Read", "Write"],
     "websiteURL": "https://www.prairielearn.com",
     "supportURL": "https://www.prairielearn.com/support",
