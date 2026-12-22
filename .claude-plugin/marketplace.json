@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "prairielearn",
-      "source": "./",
+      "source": "./plugins/prairielearn",
       "description": "Work with your PrairieLearn courses—such as analyzing student results, drafting and editing questions, handling course operations, and more.",
       "author": {
         "name": "PrairieLearn",

@@ -3,12 +3,13 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 root = Path(__file__).resolve().parent.parent
+plugin_dir = root / "plugins/prairielearn"
 output = root / "dist/prairielearn-openai-plugin.zip"
 output.parent.mkdir(exist_ok=True)
 
 # OpenAI requires this extension for submission, but the portable Agent Plugins
 # 1.0 schema disallows extra fields on individual MCP servers.
-mcp = json.loads((root / "mcp.json").read_text())
+mcp = json.loads((plugin_dir / "mcp.json").read_text())
 server = mcp["mcpServers"]["prairielearn"]
 server["extensions"] = {
     "com.openai": {
@@ -28,11 +29,11 @@ server["extensions"] = {
 }
 
 with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
-    archive.write(root / "plugin.json", "plugin.json")
+    archive.write(plugin_dir / "plugin.json", "plugin.json")
     archive.writestr("mcp.json", json.dumps(mcp, indent=2) + "\n")
-    archive.write(root / "icon.png", "icon.png")
-    for path in sorted((root / "skills").rglob("*")):
+    archive.write(plugin_dir / "icon.png", "icon.png")
+    for path in sorted((plugin_dir / "skills").rglob("*")):
         if path.is_file() and path.name != ".DS_Store":
-            archive.write(path, path.relative_to(root))
+            archive.write(path, path.relative_to(plugin_dir))
 
 print(f"Built {output}")

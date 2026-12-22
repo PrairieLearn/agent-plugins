@@ -4,7 +4,7 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 pl_dir="${1:-${repo_root}/../PrairieLearn}"
 src_skills="${pl_dir}/packages/course-agent-skills/skills"
-dst_skills="${repo_root}/skills"
+dst_skills="${repo_root}/plugins/prairielearn/skills"
 
 if [[ ! -d "${src_skills}" ]]; then
   echo "Error: could not find ${src_skills}" >&2
