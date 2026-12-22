@@ -10,7 +10,7 @@
       "category": "Education & Research",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./plugins/prairielearn"
       },
       "policy": {
         "installation": "AVAILABLE",

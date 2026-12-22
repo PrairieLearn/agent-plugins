@@ -19,7 +19,7 @@ validate-json:
 
 validate-claude:
 	claude plugin validate --strict .
-	claude plugin validate --profile directory --strict .claude-plugin/plugin.json
+	claude plugin validate --profile directory --strict plugins/prairielearn/.claude-plugin/plugin.json
 
 build-openai-zip:
 	python3 scripts/build-openai-zip.py

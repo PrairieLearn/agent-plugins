@@ -54,22 +54,23 @@ Share the [reviewer walkthrough](demo/README.md) with OpenAI and Anthropic. The 
 
 ### Repository layout
 
-Skills live once in `skills/` and are shared across all supported agent manifests at the repository root:
+The PrairieLearn plugin lives in `plugins/prairielearn/` so the shipped plugin folder stays free of repository build scripts, demo fixtures, and maintainer docs (required for non-verified directory submissions). Skills live once in `plugins/prairielearn/skills/` and are shared across all supported agent manifests:
 
-- **Agent Plugins 1.0 (OpenAI / GitHub Copilot):** `plugin.json`, `mcp.json`
-- **Codex:** `.agents/plugins/marketplace.json`, `.codex-plugin/plugin.json`, `.mcp.json`
-- **Claude Code:** `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `.mcp.json`
-- **Antigravity:** `.antigravity-plugin/plugin.json`, `mcp_config.json`
+- **Marketplace indexes (repo root):** `.claude-plugin/marketplace.json`, `.agents/plugins/marketplace.json`
+- **Agent Plugins 1.0 (OpenAI / GitHub Copilot):** `plugins/prairielearn/plugin.json`, `plugins/prairielearn/mcp.json`
+- **Codex:** `plugins/prairielearn/.codex-plugin/plugin.json`, `plugins/prairielearn/.mcp.json`
+- **Claude Code:** `plugins/prairielearn/.claude-plugin/plugin.json`, `plugins/prairielearn/.claude-plugin/icon.png`, `plugins/prairielearn/.mcp.json`
+- **Antigravity:** `plugins/prairielearn/.antigravity-plugin/plugin.json`, `plugins/prairielearn/mcp_config.json`
 
 ### Commands
 
 ```sh
 make validate                                        # Validate all JSON manifests and Claude plugin/marketplace checks
 make build-openai-zip                                # Build dist/prairielearn-openai-plugin.zip for OpenAI Platform upload
-make sync-skills PRAIRIELEARN_DIR=../PrairieLearn    # Copy skills from an adjacent PrairieLearn checkout into skills/
+make sync-skills PRAIRIELEARN_DIR=../PrairieLearn    # Copy skills from an adjacent PrairieLearn checkout into plugins/prairielearn/skills/
 make clean                                           # Remove dist/
 ```
 
-`make build-openai-zip` packages only the Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) into `dist/prairielearn-openai-plugin.zip`. The build adds [OpenAI’s required OAuth settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission) to the packaged `mcp.json`. The portable manifest stays compatible with the Agent Plugins 1.0 schema. Use the generated ZIP for upload.
+`make build-openai-zip` packages only the Agent Plugins 1.0 subset (`plugin.json`, `mcp.json`, `icon.png`, `skills/`) from `plugins/prairielearn/` into `dist/prairielearn-openai-plugin.zip`. The build adds [OpenAI’s required OAuth settings](https://developers.openai.com/plugins/deploy/submission#configure-authentication-for-submission) to the packaged `mcp.json`. The portable manifest stays compatible with the Agent Plugins 1.0 schema. Use the generated ZIP for upload.
 
 The canonical `SKILL.md` files live in `PrairieLearn/PrairieLearn` under `packages/course-agent-skills/skills/`. Run `make sync-skills` (setting `PRAIRIELEARN_DIR` if your checkout isn't at `../PrairieLearn`) whenever skills change there.
